@@ -3,7 +3,7 @@ profile:
   initials: "SZ"
   headline: "Senior AI & Gameplay Programmer"
   tagline: "Unreal Engine 5 · C++ · Game AI, Tools & Data-Oriented Systems"
-  experience_years: "7+"
+  experience_years: "8+"
   location: "Remote"
   website: "https://shayan-zamiri.github.io"
   website_display: "shayan-zamiri.github.io"
@@ -17,7 +17,7 @@ profile:
   youtube: "https://www.youtube.com/channel/UCj7xbRxsGHx2bOdgvpKr3mw"
   youtube_label: "Cyborg Dev"
   summary: >-
-    Senior AI & Gameplay Programmer specializing in Unreal Engine 5 and C++ with 7+ years of
+    Senior AI & Gameplay Programmer specializing in Unreal Engine 5 and C++ with 8+ years of
     experience building game AI architectures, VR gameplay systems, and editor plugins across
     studios including Summit Experience, NoOpArmy, Dead Mage, and Cybersoul Studio. Proven track
     record shipping commercial UE5 Utility AI tooling (Wise Feline), State Tree stealth &
@@ -30,7 +30,7 @@ profile:
     - "Mass ECS"
     - "VR Gameplay"
   stats:
-    - value: "7+"
+    - value: "8+"
       label: "Years UE / C++"
     - value: "Senior AI"
       label: "Programmer"

@@ -9,7 +9,7 @@ description = 'Background, engineering philosophy, and career journey of Shayan 
 
 ### Short
 
-I'm a **Senior AI & Gameplay Programmer** specializing in **Unreal Engine 5 and C++** with over **7 years of experience** across studios including **Summit Experience**, **NoOpArmy**, **Dead Mage**, and **Cybersoul Studio**. I'm passionate about building expressive game AI, responsive gameplay systems, and clean developer tools. I believe simplicity is the key to reliable software and actively avoid unnecessary abstractions.
+I'm a **Senior AI & Gameplay Programmer** specializing in **Unreal Engine 5 and C++** with over **8 years of experience** across studios including **Summit Experience**, **NoOpArmy**, **Dead Mage**, and **Cybersoul Studio**. I'm passionate about building expressive game AI, responsive gameplay systems, and clean developer tools. I believe simplicity is the key to reliable software and actively avoid unnecessary abstractions.
 
 ---
 
