@@ -1,0 +1,13 @@
+{{- $p := .Site.Data.resume.profile -}}
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>&copy; {{ now.Format "2006" }} {{ $p.name }}</span>
+    <div class="footer-links">
+      <a href="{{ $p.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="{{ $p.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="{{ $p.youtube }}" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <a href="{{ $p.twitter }}" target="_blank" rel="noopener noreferrer">X</a>
+      <a href="mailto:{{ $p.email }}">Email</a>
+    </div>
+  </div>
+</footer>

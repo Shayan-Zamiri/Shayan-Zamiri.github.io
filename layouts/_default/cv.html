@@ -1,0 +1,150 @@
+{{ define "main" }}
+{{- $r := .Site.Data.resume -}}
+{{- $p := $r.profile -}}
+{{- $pdfRel := strings.TrimPrefix "/" $p.pdf_path | relURL -}}
+
+<div class="container">
+  <header class="page-header">
+    <div>
+      <h1 class="page-title">Curriculum Vitae</h1>
+      <p class="page-subtitle">{{ $p.name }} &mdash; {{ $p.headline }} (Unreal Engine 5 &amp; C++)</p>
+    </div>
+    <div class="page-actions">
+      <a class="btn btn-primary" href="{{ $pdfRel }}" download>Download PDF</a>
+      <a class="btn" href="{{ $pdfRel }}" target="_blank" rel="noopener noreferrer">Open PDF &nearr;</a>
+    </div>
+  </header>
+
+  <!-- Summary -->
+  <section class="cv-section">
+    <h2 class="cv-section-title">Summary</h2>
+    <p class="cv-summary">{{ $p.summary }}</p>
+  </section>
+
+  <!-- Experience -->
+  <section class="cv-section">
+    <h2 class="cv-section-title">Experience</h2>
+    <div class="cv-entries">
+      {{- range $r.experience }}
+      <article class="cv-row">
+        <div class="cv-left">
+          {{- if gt (len .roles) 1 -}}
+            {{- $first := index .roles 0 -}}
+            {{- $last := index .roles (sub (len .roles) 1) -}}
+            <div>{{ .total_duration }}</div>
+          {{- else -}}
+            {{- $only := index .roles 0 -}}
+            <div>{{ $only.period }}</div>
+          {{- end -}}
+          {{- with .location }}
+          <div>{{ . }}</div>
+          {{- end }}
+        </div>
+
+        <div class="cv-right">
+          <div class="cv-company">
+            {{- if .url -}}
+              <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .company }}</a>
+            {{- else -}}
+              {{ .company }}
+            {{- end -}}
+          </div>
+          {{- with .project_badge }}
+          <div class="cv-context">{{ . }}</div>
+          {{- end }}
+
+          {{- $multiRole := gt (len .roles) 1 -}}
+          <div class="cv-roles">
+            {{- range .roles }}
+            <div class="cv-role-line">
+              <div>
+                <span class="cv-role-title">{{ .title }}</span>
+                <span class="cv-role-meta">&middot; {{ .type }}</span>
+              </div>
+              {{- if $multiRole }}
+              <span class="cv-role-dates">{{ .period }}</span>
+              {{- end }}
+            </div>
+            {{- end }}
+          </div>
+
+          <ul class="clean-list">
+            {{- range .highlights }}
+            <li>{{ . | markdownify }}</li>
+            {{- end }}
+          </ul>
+
+          {{- with .project_link }}
+          <a class="cv-project-link" href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .label }} &nearr;</a>
+          {{- end }}
+        </div>
+      </article>
+      {{- end }}
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="cv-section">
+    <h2 class="cv-section-title">Technical Skills</h2>
+    <div class="cv-def-list">
+      {{- range $r.skills }}
+      <div class="cv-def-row">
+        <div class="cv-def-term">{{ .group }}</div>
+        <div class="cv-def-desc">
+          {{- range $i, $item := .items -}}
+            {{- if $i }}, {{ end }}{{ $item.name -}}
+          {{- end -}}
+        </div>
+      </div>
+      {{- end }}
+    </div>
+  </section>
+
+  <!-- Selected Projects -->
+  <section class="cv-section">
+    <h2 class="cv-section-title">Selected Projects</h2>
+    <div class="cv-proj-list">
+      {{- range $r.projects }}
+      <div>
+        <div class="cv-proj-item-head">
+          <span class="cv-proj-item-title">{{ .short_title }}</span>
+          <span class="cv-proj-item-links">
+            {{- range $i, $lnk := .links -}}
+              {{- if $i }} &middot; {{ end -}}
+              <a href="{{ $lnk.url }}" target="_blank" rel="noopener noreferrer">{{ $lnk.label }} &nearr;</a>
+            {{- end -}}
+          </span>
+        </div>
+        <p style="margin: 4px 0 0; color: var(--text-muted); font-size: 0.95rem;">{{ .resume_blurb | markdownify }}</p>
+      </div>
+      {{- end }}
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="cv-section">
+    <h2 class="cv-section-title">Education</h2>
+    <div class="cv-def-list">
+      {{- range $r.education }}
+      <div class="cv-def-row">
+        <div class="cv-left" style="padding-top: 0;">{{ .period }}</div>
+        <div>
+          <div class="cv-def-term">{{ .degree }}</div>
+          <div style="color: var(--text-muted); font-size: 0.94rem;">{{ .institution }}</div>
+        </div>
+      </div>
+      {{- end }}
+    </div>
+  </section>
+
+  <!-- Honors -->
+  <section class="cv-section">
+    <h2 class="cv-section-title">Honors &amp; Olympiads</h2>
+    <ul class="clean-list">
+      {{- range $r.honors }}
+      <li>{{ . }}</li>
+      {{- end }}
+    </ul>
+  </section>
+</div>
+{{ end }}

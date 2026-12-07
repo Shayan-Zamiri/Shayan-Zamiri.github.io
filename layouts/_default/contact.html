@@ -1,0 +1,52 @@
+{{ define "main" }}
+{{- $p := .Site.Data.resume.profile -}}
+
+<div class="container">
+  <header class="page-header">
+    <div>
+      <h1 class="page-title">Contact</h1>
+      <p class="page-subtitle">Reach out by email or connect on any of the platforms below.</p>
+    </div>
+  </header>
+
+  <section class="contact-section">
+    <div class="contact-list">
+      <div class="contact-row">
+        <span class="contact-label">Email</span>
+        <div class="contact-value">
+          <a href="mailto:{{ $p.email }}">{{ $p.email }}</a>
+          <button class="btn btn-sm" type="button" data-copy-text="{{ $p.email }}">Copy</button>
+        </div>
+      </div>
+
+      <div class="contact-row">
+        <span class="contact-label">LinkedIn</span>
+        <div class="contact-value">
+          <a href="{{ $p.linkedin }}" target="_blank" rel="noopener noreferrer">{{ $p.name }} &nearr;</a>
+        </div>
+      </div>
+
+      <div class="contact-row">
+        <span class="contact-label">GitHub</span>
+        <div class="contact-value">
+          <a href="{{ $p.github }}" target="_blank" rel="noopener noreferrer">github.com/{{ $p.github_handle }} &nearr;</a>
+        </div>
+      </div>
+
+      <div class="contact-row">
+        <span class="contact-label">YouTube</span>
+        <div class="contact-value">
+          <a href="{{ $p.youtube }}" target="_blank" rel="noopener noreferrer">{{ $p.youtube_label }} &nearr;</a>
+        </div>
+      </div>
+
+      <div class="contact-row">
+        <span class="contact-label">X / Twitter</span>
+        <div class="contact-value">
+          <a href="{{ $p.twitter }}" target="_blank" rel="noopener noreferrer">{{ $p.twitter_handle }} &nearr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+{{ end }}

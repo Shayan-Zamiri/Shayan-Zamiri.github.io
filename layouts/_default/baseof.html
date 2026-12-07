@@ -1,0 +1,80 @@
+{{- $r := .Site.Data.resume -}}
+{{- $p := $r.profile -}}
+{{- $pageTitle := .Site.Title -}}
+{{- if not .IsHome -}}
+  {{- $pageTitle = printf "%s — %s" .Title $p.name -}}
+{{- end -}}
+{{- $desc := .Description | default .Site.Params.description -}}
+<!DOCTYPE html>
+<html lang="{{ .Site.LanguageCode | default "en" }}" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ $pageTitle }}</title>
+  <meta name="description" content="{{ $desc }}" />
+  <meta name="author" content="{{ $p.name }}" />
+  {{- with .Site.Params.keywords }}
+  <meta name="keywords" content="{{ delimit . ", " }}" />
+  {{- end }}
+  <link rel="canonical" href="{{ .Permalink }}" />
+  <link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="{{ if .IsHome }}website{{ else }}article{{ end }}" />
+  <meta property="og:title" content="{{ $pageTitle }}" />
+  <meta property="og:description" content="{{ $desc }}" />
+  <meta property="og:url" content="{{ .Permalink }}" />
+  {{- with .Site.Params.ogImage }}
+  <meta property="og:image" content="{{ strings.TrimPrefix "/" . | absURL }}" />
+  {{- end }}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{{ $pageTitle }}" />
+  <meta name="twitter:description" content="{{ $desc }}" />
+
+  <!-- Prevent theme flash before stylesheet paints -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="{{ "css/main.css" | relURL }}" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": {{ $p.name | jsonify }},
+    "jobTitle": {{ $p.headline | jsonify }},
+    "url": {{ $p.website | jsonify }},
+    "email": {{ printf "mailto:%s" $p.email | jsonify }},
+    "sameAs": [
+      {{ $p.github | jsonify }},
+      {{ $p.linkedin | jsonify }},
+      {{ $p.twitter | jsonify }},
+      {{ $p.youtube | jsonify }}
+    ]
+  }
+  </script>
+</head>
+<body>
+  {{ partial "header.html" . }}
+  <main class="main-content">
+    {{ block "main" . }}{{ end }}
+  </main>
+  {{ partial "footer.html" . }}
+  <script src="{{ "js/main.js" | relURL }}" defer></script>
+</body>
+</html>

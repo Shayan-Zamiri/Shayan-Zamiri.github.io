@@ -1,0 +1,376 @@
+profile:
+  name: "Shayan Zamiri"
+  initials: "SZ"
+  headline: "Senior AI & Gameplay Programmer"
+  tagline: "Unreal Engine 5 · C++ · Game AI, Tools & Data-Oriented Systems"
+  experience_years: "7+"
+  location: "Remote"
+  website: "https://shayan-zamiri.github.io"
+  website_display: "shayan-zamiri.github.io"
+  pdf_path: "/ShayanZamiri_CV_GameProgrammer.pdf"
+  email: "shayan.zamiri@gmail.com"
+  github: "https://github.com/Shayan-Zamiri"
+  github_handle: "Shayan-Zamiri"
+  linkedin: "https://www.linkedin.com/in/shayan-zamiri-7a114a19a"
+  twitter: "https://twitter.com/Shayan_Zamiri"
+  twitter_handle: "@Shayan_Zamiri"
+  youtube: "https://www.youtube.com/channel/UCj7xbRxsGHx2bOdgvpKr3mw"
+  youtube_label: "Cyborg Dev"
+  summary: >-
+    Senior AI & Gameplay Programmer specializing in Unreal Engine 5 and C++ with 7+ years of
+    experience building game AI architectures, VR gameplay systems, and editor plugins across
+    studios including Summit Experience, NoOpArmy, Dead Mage, and Cybersoul Studio. Proven track
+    record shipping commercial UE5 Utility AI tooling (Wise Feline), State Tree stealth &
+    contextual dialogue AI, and data-oriented simulations (UE5 Mass). Pragmatic engineer focused
+    on clean, high-performance systems without unnecessary abstraction.
+  hero_pills:
+    - "UE5 / C++"
+    - "Utility AI & State Tree"
+    - "Slate & Editor Tools"
+    - "Mass ECS"
+    - "VR Gameplay"
+  stats:
+    - value: "7+"
+      label: "Years UE / C++"
+    - value: "Senior AI"
+      label: "Programmer"
+    - value: "UE5 Plugin"
+      label: "Wise Feline Utility AI"
+    - value: "4 Studios"
+      label: "Shipped & Production"
+
+skills:
+  - group: "Game AI & Gameplay Systems"
+    items:
+      - name: "C++ (Modern & Unreal)"
+        tier: "Proficient"
+      - name: "Unreal Engine 5 & 4"
+        tier: "Proficient"
+      - name: "Gameplay Programming"
+        tier: "Proficient"
+      - name: "Utility AI"
+        tier: "Proficient"
+      - name: "UE5 State Tree"
+        tier: "Proficient"
+      - name: "Stealth & Contextual Dialogue AI"
+        tier: "Proficient"
+      - name: "VR Development"
+        tier: "Proficient"
+      - name: "Unreal GAS"
+        tier: "Production Familiarity"
+      - name: "Network Programming"
+        tier: "Production Familiarity"
+  - group: "Engine Tools & Editor UI"
+    items:
+      - name: "UE5 Plugin Architecture"
+        tier: "Proficient"
+      - name: "Slate UI Framework"
+        tier: "Proficient"
+      - name: "Custom AI Debuggers"
+        tier: "Proficient"
+      - name: "Visual Logger"
+        tier: "Proficient"
+      - name: "Gameplay Debugger"
+        tier: "Proficient"
+  - group: "Performance & Architecture"
+    items:
+      - name: "Data-Oriented Design"
+        tier: "Experienced"
+      - name: "UE5 Mass Framework (ECS)"
+        tier: "Experienced"
+      - name: "Data Structures & Algorithms"
+        tier: "Proficient"
+      - name: "Optimization & Profiling"
+        tier: "Experienced"
+      - name: "3D Mathematics"
+        tier: "Experienced"
+      - name: "OpenGL / Custom Rendering"
+        tier: "Production Familiarity"
+      - name: "Dear ImGui"
+        tier: "Production Familiarity"
+  - group: "Workflow & Infrastructure"
+    items:
+      - name: "Perforce (P4V & Server Admin)"
+        tier: "Proficient"
+      - name: "Git"
+        tier: "Proficient"
+      - name: "CMake"
+        tier: "Experienced"
+
+experience:
+  - company: "Summit Experience"
+    location: "Texas, United States · Remote"
+    total_duration: "3 yrs 5 mos"
+    project_badge: "VR Immersive Sim / Stealth Game"
+    roles:
+      - title: "Senior AI Programmer"
+        type: "Full-time"
+        period: "Sep 2025 – May 2026"
+      - title: "Gameplay / AI Programmer"
+        type: "Part-time"
+        period: "Jan 2023 – Sep 2025"
+    highlights:
+      - "Served as **primary programmer** from early prototype onward alongside a distributed team of **veteran developers**, advancing to full-time **Senior AI Programmer**."
+      - "Architected and implemented the project's **stealth AI architecture** using **UE5 State Tree** and a **contextual AI dialogue system** inspired by Valve's Left 4 Dead approach."
+      - "Developed core **VR gameplay mechanics**, animation integrations, and in-game UI, and configured and maintained the studio's **Perforce** server infrastructure."
+    tags:
+      - "UE5"
+      - "C++"
+      - "State Tree"
+      - "Stealth AI"
+      - "VR"
+      - "Perforce"
+
+  - company: "NoOpArmy"
+    url: "https://www.nooparmygames.com/"
+    location: "Tehran, Iran · Hybrid"
+    project_badge: "Commercial UE5 Plugin"
+    roles:
+      - title: "UE5 Plugin Developer"
+        type: "Part-time"
+        period: "Oct 2022 – Oct 2023"
+    project_link:
+      label: "Wise Feline Utility AI"
+      url: "https://www.nooparmygames.com/products/wise-feline-utility-ai-for-unreal/"
+    highlights:
+      - "Implemented Wise Feline (commercial **Utility AI plugin for UE5** inspired by Dave Mark's architecture) from scratch in **C++**, and provided ongoing post-release engineering support."
+      - "Built a native Unreal Editor UI using the **Slate framework**, a dedicated **runtime AI debugger**, and integrations with **Visual Logger** and **Gameplay Debugger**."
+    tags:
+      - "UE5"
+      - "C++"
+      - "Utility AI"
+      - "Slate UI"
+      - "Plugin Dev"
+
+  - company: "Dead Mage"
+    url: "https://deadmage.com/"
+    project_badge: "Wizard of Legend 2"
+    roles:
+      - title: "Gameplay Programmer"
+        type: "Contract"
+        period: "Jul 2022 – Sep 2022"
+    project_link:
+      label: "Wizard of Legend 2 on Steam"
+      url: "https://store.steampowered.com/app/2193540/Wizard_of_Legend_2/"
+    highlights:
+      - "Enhanced **enemy AI behaviors** and combat/gameplay features for Wizard of Legend 2 in **Unreal Engine 5 C++**."
+      - "Contributed across **multiplayer network programming** and Unreal's **Gameplay Ability System (GAS)** within a **20+ member studio production team**."
+    tags:
+      - "UE5"
+      - "C++"
+      - "Unreal GAS"
+      - "Networking"
+      - "Game AI"
+
+  - company: "Cybersoul Studio"
+    location: "Tehran, Iran"
+    project_badge: "Indie Studio · Co-Founder"
+    roles:
+      - title: "UE4 / C++ Programmer"
+        type: "Self-employed · Co-Founder"
+        period: "Mar 2019 – Feb 2022"
+    highlights:
+      - "Co-founded an independent studio; shipped a casual mobile runner (**Samurai Rush**) on a regional Android storefront and developed multiple **UE4/C++** pre-production prototypes."
+      - "Engineered modular **Inventory Systems**, **AI behaviors**, and **Procedural Generation** systems while contributing to team management, concept design, and pre-production."
+    tags:
+      - "UE4"
+      - "C++"
+      - "Procedural Gen"
+      - "Gameplay Systems"
+      - "Game AI"
+
+studio_showcase:
+  - id: "summit-experience"
+    studio: "Summit Experience"
+    title: "Unannounced VR Immersive Sim / Stealth Game"
+    role_line: "Senior AI Programmer (Full-time) & Gameplay / AI Programmer · Jan 2023 – May 2026 (3 yrs 5 mos) · Texas, US (Remote)"
+    tags:
+      - "UE5"
+      - "C++"
+      - "State Tree"
+      - "Stealth AI"
+      - "Contextual Dialogue"
+      - "VR"
+      - "Perforce"
+    callout: >-
+      Built alongside a distributed US-based team of **seasoned industry veterans** from around the
+      world on an ambitious **VR immersive-sim and stealth title**. Took ownership as **primary
+      programmer** from early prototyping—establishing core VR gameplay, animation, UI, and
+      Perforce infrastructure—before advancing to full-time **Senior AI Programmer** to architect
+      the game's **UE5 State Tree stealth AI** and a **Left 4 Dead-inspired contextual dialogue
+      system**.
+
+  - id: "wizard-of-legend-2"
+    studio: "Dead Mage"
+    title: "Wizard of Legend 2"
+    role_line: "Gameplay Programmer (Contract)"
+    tags:
+      - "UE5"
+      - "C++"
+      - "Enemy AI"
+      - "Gameplay Ability System (GAS)"
+      - "Multiplayer Networking"
+    hero_image: "/Images/WizardOfLegend2.jpg"
+    hero_image_alt: "Wizard of Legend 2 key art"
+    hero_image_url: "https://store.steampowered.com/app/2193540/Wizard_of_Legend_2/"
+    links:
+      - label: "Steam Store"
+        url: "https://store.steampowered.com/app/2193540/Wizard_of_Legend_2/"
+      - label: "Dead Mage"
+        url: "https://deadmage.com/"
+    summary: "Contributed to enemy AI and fast-paced combat gameplay on Dead Mage's commercial co-op action-roguelike sequel published on Steam."
+    bullets:
+      - "Enhanced **enemy AI behaviors** and combat/gameplay systems in **Unreal Engine 5 C++**."
+      - "Collaborated within a **20+ developer production team** across **multiplayer network programming** and Unreal's **Gameplay Ability System (GAS)**."
+
+  - id: "wise-feline"
+    studio: "NoOpArmy"
+    title: "Wise Feline — Ultimate Utility AI for UE5"
+    role_line: "UE5 Plugin Developer (Part-time)"
+    tags:
+      - "UE5"
+      - "C++"
+      - "Utility AI"
+      - "Slate"
+      - "Visual Logger"
+      - "Editor Tools"
+    youtube_id: "n-juHwnlZiU"
+    links:
+      - label: "Product Page"
+        url: "https://www.nooparmygames.com/products/wise-feline-utility-ai-for-unreal/"
+      - label: "Dave Mark GDC Talk"
+        url: "https://www.gdcvault.com/play/1012410/Improving-AI-Decision-Modeling-Through%C2%A0"
+    summary: "High-performance commercial Utility AI plugin for Unreal Engine 5 built from the ground up in C++ and Slate."
+    bullets:
+      - "Custom Unreal Editor graph and inspector UI built natively with the **Slate framework**."
+      - "Dedicated **standalone runtime AI debugger** plus full **Visual Logger** and **Gameplay Debugger** integration."
+      - "Models emergent NPC decision-making inspired by **Dave Mark's Utility AI** architecture; adopted by an active community (**100+ Discord developers**) with strong Marketplace reviews."
+
+projects:
+  - id: "wise-feline"
+    title: "Wise Feline — Ultimate Utility AI for UE5"
+    short_title: "Wise Feline (UE5 Utility AI)"
+    category: "Commercial Plugin · AI & Tools"
+    filter_keys:
+      - "ai-ecs"
+      - "tools-plugins"
+    featured: true
+    commercial: true
+    youtube_id: "n-juHwnlZiU"
+    links:
+      - label: "Product Page"
+        url: "https://www.nooparmygames.com/products/wise-feline-utility-ai-for-unreal/"
+        primary: true
+      - label: "Dave Mark GDC Talk"
+        url: "https://www.gdcvault.com/play/1012410/Improving-AI-Decision-Modeling-Through%C2%A0"
+        primary: false
+    summary: "High-performance commercial Utility AI plugin for Unreal Engine 5 built from the ground up in C++ and Slate."
+    resume_blurb: "Commercial UE5 Utility AI plugin built in C++ & Slate with custom runtime debugger, Visual Logger, and Gameplay Debugger integration."
+    bullets:
+      - "Custom Unreal Editor graph/inspector UI built natively with the Slate framework."
+      - "Dedicated standalone runtime AI debugger plus full Visual Logger and Gameplay Debugger integration."
+      - "Models emergent NPC decision-making inspired by Dave Mark's Utility AI architecture; adopted by an active community (100+ Discord developers) with strong Marketplace reviews."
+    tags:
+      - "UE5"
+      - "C++"
+      - "Utility AI"
+      - "Slate"
+      - "Visual Logger"
+      - "Editor Tools"
+
+  - id: "ue5-mass-rts"
+    title: "Data-Oriented RTS Formation & Movement (UE5 Mass)"
+    short_title: "UE5 Mass RTS Formation & Movement"
+    category: "AI & Data-Oriented ECS"
+    filter_keys:
+      - "ai-ecs"
+    featured: true
+    commercial: false
+    youtube_id: "w-AT-couaNc"
+    links:
+      - label: "GitHub (MassSandbox)"
+        url: "https://github.com/Shayan-Zamiri/MassSandbox"
+        primary: true
+    summary: "Cache-friendly RTS unit formation and crowd movement built with Unreal Engine 5's Mass Entity Component System."
+    resume_blurb: "Data-oriented RTS unit formation and crowd movement simulation built on UE5's Mass ECS framework."
+    bullets:
+      - "Leverages **UE5 Mass** processors, fragments, and archetypes for **data-oriented** unit movement and formation cohesion."
+      - "Designed to scale cleanly across large entity counts without traditional Actor/Component overhead."
+    tags:
+      - "UE5"
+      - "C++"
+      - "Mass ECS"
+      - "Data-Oriented Design"
+      - "RTS AI"
+
+  - id: "cyber-engine"
+    title: "Cyber Engine — C++ / OpenGL 3D Renderer"
+    short_title: "Cyber Engine"
+    category: "Engine & Rendering"
+    filter_keys:
+      - "engine-procedural"
+    featured: true
+    commercial: false
+    youtube_id: "67-FcIrju5g"
+    links:
+      - label: "GitHub Repository"
+        url: "https://github.com/Shayan-Zamiri/CyberEngine"
+        primary: true
+    summary: "Custom C++ 3D renderer and low-level engine architecture testbed built from scratch."
+    resume_blurb: "Custom C++ / OpenGL / CMake 3D renderer and educational engine testbed with Dear ImGui tooling and .obj mesh pipeline."
+    bullets:
+      - "Imports and renders 3D **.obj meshes** with custom camera, shader, and rendering pipeline."
+      - "Integrated **Dear ImGui** real-time scene/debug UI and cross-platform **CMake** build setup."
+    tags:
+      - "C++"
+      - "OpenGL"
+      - "Dear ImGui"
+      - "CMake"
+      - "3D Rendering"
+
+  - id: "uevoxelcraft"
+    title: "UEVoxelCraft — Procedural Voxel World"
+    short_title: "UEVoxelCraft"
+    category: "Procedural Systems"
+    filter_keys:
+      - "engine-procedural"
+    featured: true
+    commercial: false
+    video_mp4: "/Videos/UEVOXELCRAFT1.mp4"
+    images:
+      - src: "/Images/UEVOXELCRAFT1.png"
+        caption: "Procedural voxel terrain & atmospheric lighting"
+      - src: "/Images/UEVOXELCRAFT2.png"
+        caption: "Wireframe debug view: hidden-face culling (renders only air-exposed faces)"
+      - src: "/Images/UEVOXELCRAFT3.png"
+        caption: "Dynamic distance-based chunk streaming & world generation"
+    links:
+      - label: "GitHub Repository"
+        url: "https://github.com/Shayan-Zamiri/UEVoxelCraft"
+        primary: true
+    summary: "Optimized procedural voxel terrain and block-interaction system in Unreal Engine C++."
+    resume_blurb: "Optimized Unreal C++ voxel world using RuntimeMeshComponent, FastNoiseLite, hidden-face culling, dynamic chunk streaming, and Flyweight/Asset Manager inventory."
+    bullets:
+      - "Procedural terrain generation powered by **RuntimeMeshComponent** and **FastNoiseLite** with strict **hidden-face culling**."
+      - "Dynamic distance-based **chunk streaming** around the character with real-time chunk mesh updates when adding/removing blocks."
+      - "Data-driven **Inventory System** built on Unreal **DataAssets / Asset Manager** and the **Flyweight pattern**."
+    tags:
+      - "Unreal C++"
+      - "Procedural Generation"
+      - "RuntimeMeshComponent"
+      - "FastNoiseLite"
+      - "Optimization"
+
+education:
+  - degree: "B.Sc. in Computer Science"
+    institution: "University of Science and Culture"
+    period: "2019 – 2023"
+  - degree: "Mathematics and Physics Diploma"
+    institution: "Hatef High School"
+    period: "2016 – 2019"
+
+honors:
+  - "First-Stage Qualifier — Iranian National Mathematics Olympiad (2018)"
+  - "First-Stage Qualifier — Iranian National Physics Olympiad (2017, 2018)"
+  - "First-Stage Qualifier — Iranian National Astronomy Olympiad (2017, 2018)"
+  - "Top-Rated Participant — Khwarizmi Youth Award (2016)"

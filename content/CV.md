@@ -1,8 +1,8 @@
-+++ 
-title = 'CV' 
-date = 2024-01-14T07:07:07+01:00
-draft = false 
-summary = ''
 +++
-
-[Download-pdf](https://github.com/Shayan-Zamiri/Shayan-Zamiri.github.io/blob/main/static/ShayanZamiri_CV_GameProgrammer.pdf)
+title = 'Curriculum Vitae'
+date = 2026-12-07T00:00:00Z
+draft = false
+layout = 'cv'
+url = '/cv/'
+description = 'Resume and work history of Shayan Zamiri — Senior AI & Gameplay Programmer (UE5 / C++).'
++++

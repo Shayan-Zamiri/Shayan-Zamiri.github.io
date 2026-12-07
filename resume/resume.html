@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shayan Zamiri — Resume</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 14mm 15mm;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      color: #171615;
+      background: #ffffff;
+      font-size: 10pt;
+      line-height: 1.48;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    a {
+      color: #2f577d;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    strong {
+      color: #111110;
+      font-weight: 600;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 180mm;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-bottom: 10pt;
+      border-bottom: 1.5pt solid #2f577d;
+      margin-bottom: 14pt;
+      gap: 14pt;
+    }
+
+    .name {
+      font-size: 22pt;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #171615;
+      line-height: 1.1;
+    }
+
+    .headline {
+      font-size: 10.2pt;
+      font-weight: 600;
+      color: #2f577d;
+      margin-top: 3pt;
+      white-space: nowrap;
+    }
+
+    .contact-col {
+      text-align: right;
+      font-size: 9pt;
+      line-height: 1.55;
+      color: #46433d;
+      white-space: nowrap;
+    }
+
+    .contact-col .sep {
+      color: #b0aca2;
+      margin: 0 4pt;
+    }
+
+    /* Sections */
+    .section {
+      margin-bottom: 15pt;
+    }
+
+    .section:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-title {
+      font-size: 9.8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #9a542d;
+      border-bottom: 0.75pt solid #d8d4cb;
+      padding-bottom: 3pt;
+      margin-bottom: 8pt;
+      break-after: avoid;
+    }
+
+    .summary {
+      color: #2c2a27;
+      font-size: 9.9pt;
+      line-height: 1.52;
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 5pt;
+    }
+
+    .skill-row {
+      display: grid;
+      grid-template-columns: 145pt 1fr;
+      gap: 10pt;
+      align-items: baseline;
+    }
+
+    .skill-cat {
+      font-weight: 700;
+      color: #171615;
+      font-size: 9.4pt;
+    }
+
+    .skill-list {
+      color: #33312d;
+      font-size: 9.4pt;
+    }
+
+    /* Work Experience */
+    .exp-item {
+      margin-bottom: 12pt;
+      break-inside: avoid;
+    }
+
+    .exp-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .exp-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10pt;
+      margin-bottom: 2.5pt;
+    }
+
+    .exp-company {
+      font-size: 11pt;
+      font-weight: 700;
+      color: #171615;
+    }
+
+    .company-link {
+      color: #171615;
+      border-bottom: 0.75pt solid #cbd5e1;
+    }
+
+    .exp-meta {
+      font-size: 8.8pt;
+      color: #6b6860;
+      text-align: right;
+    }
+
+    .meta-project {
+      color: #9a542d;
+      font-weight: 500;
+    }
+
+    .meta-duration {
+      font-weight: 600;
+      color: #33312d;
+    }
+
+    .roles {
+      margin-bottom: 4.5pt;
+    }
+
+    .role-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10pt;
+      line-height: 1.4;
+    }
+
+    .role-title {
+      font-weight: 600;
+      color: #2f577d;
+      font-size: 9.9pt;
+    }
+
+    .role-type {
+      color: #6b6860;
+      font-size: 8.9pt;
+      margin-left: 3pt;
+    }
+
+    .role-period {
+      font-size: 9pt;
+      font-weight: 600;
+      color: #46433d;
+      white-space: nowrap;
+    }
+
+    .bullets {
+      list-style: disc;
+      padding-left: 14pt;
+      color: #2c2a27;
+    }
+
+    .bullets li {
+      margin-bottom: 3.5pt;
+      font-size: 9.5pt;
+      line-height: 1.46;
+    }
+
+    .bullets li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Page 2 Start */
+    .page-break {
+      break-before: page;
+    }
+
+    /* Selected Projects */
+    .proj-item {
+      margin-bottom: 11pt;
+      break-inside: avoid;
+    }
+
+    .proj-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .proj-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10pt;
+      margin-bottom: 1.5pt;
+    }
+
+    .proj-title {
+      font-size: 10.4pt;
+      font-weight: 700;
+      color: #171615;
+    }
+
+    .proj-links {
+      font-size: 8.8pt;
+      white-space: nowrap;
+    }
+
+    .proj-tags {
+      font-size: 8.5pt;
+      color: #6b6860;
+      margin-bottom: 4pt;
+    }
+
+    /* Education & Honors */
+    .edu-block {
+      break-inside: avoid;
+    }
+
+    .edu-item {
+      margin-bottom: 7pt;
+    }
+
+    .edu-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10pt;
+    }
+
+    .edu-degree {
+      font-weight: 700;
+      color: #171615;
+      font-size: 9.8pt;
+    }
+
+    .edu-period {
+      font-size: 9pt;
+      font-weight: 600;
+      color: #46433d;
+    }
+
+    .edu-sub {
+      color: #6b6860;
+      font-size: 9.2pt;
+    }
+
+    .honors-list {
+      list-style: disc;
+      padding-left: 14pt;
+      color: #2c2a27;
+    }
+
+    .honors-list li {
+      font-size: 9.5pt;
+      line-height: 1.48;
+      margin-bottom: 3.5pt;
+    }
+
+    .honors-list li:last-child {
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div>
+        <h1 class="name">Shayan Zamiri</h1>
+        <div class="headline">Senior AI &amp; Gameplay Programmer &mdash; UE5 / C++</div>
+      </div>
+      <div class="contact-col">
+        <div>
+          <a href="https://shayan-zamiri.github.io">shayan-zamiri.github.io</a>
+          <span class="sep">|</span>
+          <a href="mailto:shayan.zamiri@gmail.com">shayan.zamiri@gmail.com</a>
+        </div>
+        <div>
+          <a href="https://github.com/Shayan-Zamiri">GitHub</a>
+          <span class="sep">|</span>
+          <a href="https://www.linkedin.com/in/shayan-zamiri-7a114a19a">LinkedIn</a>
+          <span class="sep">|</span>
+          <a href="https://twitter.com/Shayan_Zamiri">X / Twitter</a>
+          <span class="sep">|</span>
+          <a href="https://www.youtube.com/channel/UCj7xbRxsGHx2bOdgvpKr3mw">YouTube (Cyborg Dev)</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="section">
+      <h2 class="section-title">Summary</h2>
+      <p class="summary">Senior AI &amp; Gameplay Programmer specializing in Unreal Engine 5 and C++ with 7+ years of experience building game AI architectures, VR gameplay systems, and editor plugins across studios including Summit Experience, NoOpArmy, Dead Mage, and Cybersoul Studio. Proven track record shipping commercial UE5 Utility AI tooling (Wise Feline), State Tree stealth &amp; contextual dialogue AI, and data-oriented simulations (UE5 Mass). Pragmatic engineer focused on clean, high-performance systems without unnecessary abstraction.</p>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        
+            <div class="skill-row">
+              <div class="skill-cat">Game AI &amp; Gameplay Systems</div>
+              <div class="skill-list">C++ (Modern &amp; Unreal), Unreal Engine 5 &amp; 4, Gameplay Programming, Utility AI, UE5 State Tree, Stealth &amp; Contextual Dialogue AI, VR Development, Unreal GAS, Network Programming</div>
+            </div>
+            
+            <div class="skill-row">
+              <div class="skill-cat">Engine Tools &amp; Editor UI</div>
+              <div class="skill-list">UE5 Plugin Architecture, Slate UI Framework, Custom AI Debuggers, Visual Logger, Gameplay Debugger</div>
+            </div>
+            
+            <div class="skill-row">
+              <div class="skill-cat">Performance &amp; Architecture</div>
+              <div class="skill-list">Data-Oriented Design, UE5 Mass Framework (ECS), Data Structures &amp; Algorithms, Optimization &amp; Profiling, 3D Mathematics, OpenGL / Custom Rendering, Dear ImGui</div>
+            </div>
+            
+            <div class="skill-row">
+              <div class="skill-cat">Workflow &amp; Infrastructure</div>
+              <div class="skill-list">Perforce (P4V &amp; Server Admin), Git, CMake</div>
+            </div>
+            
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Work Experience</h2>
+      
+            <article class="exp-item">
+              <div class="exp-head">
+                <div class="exp-company"><span class="company-name">Summit Experience</span></div>
+                <div class="exp-meta"><span class="meta-project">VR Immersive Sim / Stealth Game</span> &middot; <span class="meta-text">Texas, United States · Remote</span> &middot; <span class="meta-duration">3 yrs 5 mos</span></div>
+              </div>
+              <div class="roles">
+                <div class="role-row">
+                  <div class="role-left">
+                    <span class="role-title">Senior AI Programmer</span>
+                    <span class="role-type">(Full-time)</span>
+                  </div>
+                  <div class="role-period">Sep 2025 – May 2026</div>
+                </div>
+                
+                <div class="role-row">
+                  <div class="role-left">
+                    <span class="role-title">Gameplay / AI Programmer</span>
+                    <span class="role-type">(Part-time)</span>
+                  </div>
+                  <div class="role-period">Jan 2023 – Sep 2025</div>
+                </div>
+                </div>
+              <ul class="bullets"><li>Served as <strong>primary programmer</strong> from early prototype onward alongside a distributed team of <strong>veteran developers</strong>, advancing to full-time <strong>Senior AI Programmer</strong>.</li><li>Architected and implemented the project&#x27;s <strong>stealth AI architecture</strong> using <strong>UE5 State Tree</strong> and a <strong>contextual AI dialogue system</strong> inspired by Valve&#x27;s Left 4 Dead approach.</li><li>Developed core <strong>VR gameplay mechanics</strong>, animation integrations, and in-game UI, and configured and maintained the studio&#x27;s <strong>Perforce</strong> server infrastructure.</li></ul>
+            </article>
+            
+            <article class="exp-item">
+              <div class="exp-head">
+                <div class="exp-company"><a class="company-link" href="https://www.nooparmygames.com/">NoOpArmy</a></div>
+                <div class="exp-meta"><span class="meta-project">Commercial UE5 Plugin</span> &middot; <span class="meta-text">Tehran, Iran · Hybrid</span></div>
+              </div>
+              <div class="roles">
+                <div class="role-row">
+                  <div class="role-left">
+                    <span class="role-title">UE5 Plugin Developer</span>
+                    <span class="role-type">(Part-time)</span>
+                  </div>
+                  <div class="role-period">Oct 2022 – Oct 2023</div>
+                </div>
+                </div>
+              <ul class="bullets"><li>Implemented <a href="https://www.nooparmygames.com/products/wise-feline-utility-ai-for-unreal/"><strong>Wise Feline</strong></a> (commercial <strong>Utility AI plugin for UE5</strong> inspired by Dave Mark&#x27;s architecture) from scratch in <strong>C++</strong>, and provided ongoing post-release engineering support.</li><li>Built a native Unreal Editor UI using the <strong>Slate framework</strong>, a dedicated <strong>runtime AI debugger</strong>, and integrations with <strong>Visual Logger</strong> and <strong>Gameplay Debugger</strong>.</li></ul>
+            </article>
+            
+            <article class="exp-item">
+              <div class="exp-head">
+                <div class="exp-company"><a class="company-link" href="https://deadmage.com/">Dead Mage</a></div>
+                <div class="exp-meta"><span class="meta-project">Wizard of Legend 2</span></div>
+              </div>
+              <div class="roles">
+                <div class="role-row">
+                  <div class="role-left">
+                    <span class="role-title">Gameplay Programmer</span>
+                    <span class="role-type">(Contract)</span>
+                  </div>
+                  <div class="role-period">Jul 2022 – Sep 2022</div>
+                </div>
+                </div>
+              <ul class="bullets"><li>Enhanced <strong>enemy AI behaviors</strong> and combat/gameplay features for <a href="https://store.steampowered.com/app/2193540/Wizard_of_Legend_2/"><strong>Wizard of Legend 2</strong></a> in <strong>Unreal Engine 5 C++</strong>.</li><li>Contributed across <strong>multiplayer network programming</strong> and Unreal&#x27;s <strong>Gameplay Ability System (GAS)</strong> within a <strong>20+ member studio production team</strong>.</li></ul>
+            </article>
+            
+            <article class="exp-item">
+              <div class="exp-head">
+                <div class="exp-company"><span class="company-name">Cybersoul Studio</span></div>
+                <div class="exp-meta"><span class="meta-project">Indie Studio · Co-Founder</span> &middot; <span class="meta-text">Tehran, Iran</span></div>
+              </div>
+              <div class="roles">
+                <div class="role-row">
+                  <div class="role-left">
+                    <span class="role-title">UE4 / C++ Programmer</span>
+                    <span class="role-type">(Self-employed · Co-Founder)</span>
+                  </div>
+                  <div class="role-period">Mar 2019 – Feb 2022</div>
+                </div>
+                </div>
+              <ul class="bullets"><li>Co-founded an independent studio; shipped a casual mobile runner (<strong>Samurai Rush</strong>) on a regional Android storefront and developed multiple <strong>UE4/C++</strong> pre-production prototypes.</li><li>Engineered modular <strong>Inventory Systems</strong>, <strong>AI behaviors</strong>, and <strong>Procedural Generation</strong> systems while contributing to team management, concept design, and pre-production.</li></ul>
+            </article>
+            
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Selected Technical Projects</h2>
+      
+            <article class="proj-item">
+              <div class="proj-head">
+                <div class="proj-title">UE5 Mass RTS Formation &amp; Movement</div>
+                <div class="proj-links"><a href="https://github.com/Shayan-Zamiri/MassSandbox">GitHub (MassSandbox)</a></div>
+              </div>
+              <div class="proj-tags">UE5 &middot; C++ &middot; Mass ECS &middot; Data-Oriented Design &middot; RTS AI</div>
+              <ul class="bullets"><li>Leverages <strong>UE5 Mass</strong> processors, fragments, and archetypes for <strong>data-oriented</strong> unit movement and formation cohesion.</li><li>Designed to scale cleanly across large entity counts without traditional Actor/Component overhead.</li></ul>
+            </article>
+            
+            <article class="proj-item">
+              <div class="proj-head">
+                <div class="proj-title">Cyber Engine</div>
+                <div class="proj-links"><a href="https://github.com/Shayan-Zamiri/CyberEngine">GitHub Repository</a></div>
+              </div>
+              <div class="proj-tags">C++ &middot; OpenGL &middot; Dear ImGui &middot; CMake &middot; 3D Rendering</div>
+              <ul class="bullets"><li>Imports and renders 3D <strong>.obj meshes</strong> with custom camera, shader, and rendering pipeline.</li><li>Integrated <strong>Dear ImGui</strong> real-time scene/debug UI and cross-platform <strong>CMake</strong> build setup.</li></ul>
+            </article>
+            
+            <article class="proj-item">
+              <div class="proj-head">
+                <div class="proj-title">UEVoxelCraft</div>
+                <div class="proj-links"><a href="https://github.com/Shayan-Zamiri/UEVoxelCraft">GitHub Repository</a></div>
+              </div>
+              <div class="proj-tags">Unreal C++ &middot; Procedural Generation &middot; RuntimeMeshComponent &middot; FastNoiseLite &middot; Optimization</div>
+              <ul class="bullets"><li>Procedural terrain generation powered by <strong>RuntimeMeshComponent</strong> and <strong>FastNoiseLite</strong> with strict <strong>hidden-face culling</strong>.</li><li>Dynamic distance-based <strong>chunk streaming</strong> around the character with real-time chunk mesh updates when adding/removing blocks.</li></ul>
+            </article>
+            
+    </section>
+
+    <section class="section edu-block">
+      <h2 class="section-title">Education</h2>
+      
+            <div class="edu-item">
+              <div class="edu-row">
+                <span class="edu-degree">B.Sc. in Computer Science</span>
+                <span class="edu-period">2019 – 2023</span>
+              </div>
+              <div class="edu-sub">University of Science and Culture</div>
+            </div>
+            
+            <div class="edu-item">
+              <div class="edu-row">
+                <span class="edu-degree">Mathematics and Physics Diploma</span>
+                <span class="edu-period">2016 – 2019</span>
+              </div>
+              <div class="edu-sub">Hatef High School</div>
+            </div>
+            
+    </section>
+
+    <section class="section edu-block">
+      <h2 class="section-title">Honors &amp; Olympiads</h2>
+      <ul class="honors-list">
+        <li>First-Stage Qualifier — Iranian National Mathematics Olympiad (2018)</li><li>First-Stage Qualifier — Iranian National Physics Olympiad (2017, 2018)</li><li>First-Stage Qualifier — Iranian National Astronomy Olympiad (2017, 2018)</li><li>Top-Rated Participant — Khwarizmi Youth Award (2016)</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>

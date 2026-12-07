@@ -1,0 +1,15 @@
+{{ define "main" }}
+<div class="container">
+  <header class="page-header">
+    <div>
+      <h1 class="page-title">Portfolio</h1>
+      <p class="page-subtitle">Unreal Engine 5 plugins, Mass ECS systems, C++ rendering, and procedural generation.</p>
+    </div>
+    <div class="page-actions">
+      <a class="btn btn-sm" href="{{ "cv/" | relURL }}">View CV</a>
+    </div>
+  </header>
+
+  {{ partial "portfolio-showcase.html" . }}
+</div>
+{{ end }}

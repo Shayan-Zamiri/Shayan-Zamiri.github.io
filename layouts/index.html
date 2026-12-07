@@ -1,0 +1,24 @@
+{{ define "main" }}
+{{- $p := .Site.Data.resume.profile -}}
+{{- $pdfRel := strings.TrimPrefix "/" $p.pdf_path | relURL -}}
+
+<div class="container">
+  <section class="intro">
+    <h1 class="intro-title">{{ $p.name }}</h1>
+    <div class="intro-role">{{ $p.headline }} &mdash; Unreal Engine 5 &amp; C++</div>
+    <p class="intro-bio">
+      <strong>7+ years</strong> of experience building <strong>game AI architectures</strong>, VR &amp; PC gameplay systems, and editor plugins in <strong>C++ and Unreal Engine 5</strong>. Focused on clean, performance-aware systems and practical simplicity without unnecessary abstraction.
+    </p>
+    <div class="inline-links">
+      <a href="{{ "cv/" | relURL }}">Curriculum Vitae</a>
+      <a href="{{ $pdfRel }}" download>Download PDF</a>
+      <a href="{{ $p.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="{{ $p.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="{{ $p.youtube }}" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <a href="mailto:{{ $p.email }}">Email</a>
+    </div>
+  </section>
+
+  {{ partial "portfolio-showcase.html" . }}
+</div>
+{{ end }}

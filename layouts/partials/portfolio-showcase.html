@@ -1,0 +1,165 @@
+{{- $studio := .Site.Data.resume.studio_showcase -}}
+{{- $projects := .Site.Data.resume.projects -}}
+<div class="projects-wrap">
+  <!-- Studio & Commercial Work -->
+  <section class="projects-group" aria-label="Studio and commercial work">
+    <div class="section-label">Studio &amp; Commercial Work</div>
+
+    {{- range $studio }}
+    <article class="project-entry" id="{{ .id }}">
+      {{- with .studio }}
+      <span class="studio-tag">{{ . }}</span>
+      {{- end }}
+
+      <div class="project-head">
+        <h2 class="project-title">{{ .title }}</h2>
+        {{- with .links }}
+        <div class="project-head-links">
+          {{- range . }}
+          <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .label }} &nearr;</a>
+          {{- end }}
+        </div>
+        {{- end }}
+      </div>
+
+      {{- with .role_line }}
+      <div class="project-role">{{ . }}</div>
+      {{- end }}
+
+      {{- with .tags }}
+      <div class="tech-tags">
+        {{- range . }}
+        <span class="tech-tag">{{ . }}</span>
+        {{- end }}
+      </div>
+      {{- end }}
+
+      {{- with .callout }}
+      <div class="editorial-callout">
+        <p>{{ . | markdownify }}</p>
+      </div>
+      {{- end }}
+
+      {{- if .hero_image }}
+        {{- $imgURL := strings.TrimPrefix "/" .hero_image | relURL -}}
+        {{- if .hero_image_url }}
+        <a class="image-frame" href="{{ .hero_image_url }}" target="_blank" rel="noopener noreferrer">
+          <img src="{{ $imgURL }}" alt="{{ .hero_image_alt | default .title }}" loading="lazy" />
+        </a>
+        {{- else }}
+        <div class="image-frame">
+          <img src="{{ $imgURL }}" alt="{{ .hero_image_alt | default .title }}" loading="lazy" />
+        </div>
+        {{- end }}
+      {{- else if .youtube_id }}
+      <div class="media-frame">
+        <iframe
+          src="https://www.youtube.com/embed/{{ .youtube_id }}"
+          title="{{ .title }}"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>
+      {{- end }}
+
+      {{- with .summary }}
+      <p class="project-desc">{{ . | markdownify }}</p>
+      {{- end }}
+
+      {{- with .bullets }}
+      <ul class="clean-list">
+        {{- range . }}
+        <li>{{ . | markdownify }}</li>
+        {{- end }}
+      </ul>
+      {{- end }}
+    </article>
+    {{- end }}
+  </section>
+
+  <!-- Technical & Open-Source Projects -->
+  <section class="projects-group" aria-label="Technical and open-source projects">
+    <div class="section-label">Technical &amp; Open-Source Projects</div>
+
+    {{- range $projects }}
+      {{- if not .commercial }}
+      <article class="project-entry" id="{{ .id }}">
+        <div class="project-head">
+          <h2 class="project-title">{{ .title }}</h2>
+          {{- with .links }}
+          <div class="project-head-links">
+            {{- range . }}
+            <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .label }} &nearr;</a>
+            {{- end }}
+          </div>
+          {{- end }}
+        </div>
+
+        {{- with .tags }}
+        <div class="tech-tags">
+          {{- range . }}
+          <span class="tech-tag">{{ . }}</span>
+          {{- end }}
+        </div>
+        {{- end }}
+
+        {{- if .youtube_id }}
+        <div class="media-frame">
+          <iframe
+            src="https://www.youtube.com/embed/{{ .youtube_id }}"
+            title="{{ .title }}"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </div>
+        {{- else if .video_mp4 }}
+        <div class="media-frame">
+          <video controls playsinline preload="metadata">
+            <source src="{{ strings.TrimPrefix "/" .video_mp4 | relURL }}" type="video/mp4" />
+            Your browser does not support HTML5 video playback.
+          </video>
+        </div>
+        {{- end }}
+
+        {{- with .images }}
+        <div class="gallery-row">
+          {{- range . }}
+          {{- $imgURL := strings.TrimPrefix "/" .src | relURL -}}
+          <button
+            class="gallery-item"
+            type="button"
+            data-lightbox-src="{{ $imgURL }}"
+            data-lightbox-caption="{{ .caption }}"
+            aria-label="Enlarge screenshot: {{ .caption }}">
+            <img src="{{ $imgURL }}" alt="{{ .caption }}" loading="lazy" />
+            <span class="gallery-caption">{{ .caption }}</span>
+          </button>
+          {{- end }}
+        </div>
+        {{- end }}
+
+        <p class="project-desc">{{ .summary | markdownify }}</p>
+
+        <ul class="clean-list">
+          {{- range .bullets }}
+          <li>{{ . | markdownify }}</li>
+          {{- end }}
+        </ul>
+      </article>
+      {{- end }}
+    {{- end }}
+  </section>
+</div>
+
+<!-- Lightbox Modal -->
+<div class="lightbox" data-lightbox aria-hidden="true" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+  <div class="lightbox-inner">
+    <div class="lightbox-bar">
+      <span class="lightbox-caption" data-lightbox-caption></span>
+      <button class="btn btn-sm" type="button" data-lightbox-close>Close (Esc)</button>
+    </div>
+    <img class="lightbox-img" data-lightbox-img src="" alt="" />
+  </div>
+</div>
