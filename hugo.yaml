@@ -16,7 +16,7 @@ params:
     - "Wise Feline"
     - "State Tree"
     - "UE5 Mass"
-  ogImage: "/Images/UEVOXELCRAFT1.png"
+  ogImage: "/og-card.png"
   contact:
     email: "shayan.zamiri@gmail.com"
   social:
